@@ -354,3 +354,5 @@ The following screenshots document the investigation process and key findings.
 **Platform:** Splunk Enterprise  
 **Data Source:** Custom simulated Windows Security event dataset  
 **Focus:** Windows Endpoint Security Monitoring and Incident Investigation
+
+**Download Dataset:** [windows_security_lab_dataset.csv](windows_security_lab_dataset.csv)
