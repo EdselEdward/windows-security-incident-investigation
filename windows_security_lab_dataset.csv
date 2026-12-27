@@ -1,0 +1,28 @@
+
+RecordNumber,TimeCreated,EventID,EventName,Computer,SubjectUserName,SubjectLogonId,TargetUserName,TargetLogonId,IpAddress,LogonType,Status,GroupName,MemberName,NewProcessName,CommandLine,ParentProcessName,EvidenceSource
+10001,2026-12-27T08:00:12,4624,Successful logon,WS-FIN-014.corp.local,-,-,mrivera,0x31A2,10.10.10.24,2,,,,,,,Simulated
+10002,2026-12-27T08:01:03,4688,Process creation,WS-FIN-014.corp.local,mrivera,0x31A2,,,,,,,,"C:\Windows\System32\notepad.exe","notepad.exe C:\Users\mrivera\Documents\shift-notes.txt","C:\Windows\explorer.exe",Simulated
+10003,2026-12-27T08:03:41,4624,Successful logon,DC01.corp.local,-,-,svc_backup,0x44B1,10.10.10.12,3,,,,,,,,Simulated
+10004,2026-12-27T08:05:16,4688,Process creation,WS-HR-008.corp.local,lchen,0x51C0,,,,,,,,"C:\Program Files\Microsoft Office\root\Office16\WINWORD.EXE","WINWORD.EXE C:\Users\lchen\Documents\leave-policy.docx","C:\Windows\explorer.exe",Simulated
+10005,2026-12-27T08:14:02,4625,Failed logon,WS-FIN-014.corp.local,-,-,jsmith,,10.10.20.55,10,0xC000006D,,,,,,,Simulated
+10006,2026-12-27T08:14:09,4625,Failed logon,WS-FIN-014.corp.local,-,-,jsmith,,10.10.20.55,10,0xC000006A,,,,,,,Simulated
+10007,2026-12-27T08:14:17,4625,Failed logon,WS-FIN-014.corp.local,-,-,jsmith,,10.10.20.55,10,0xC000006A,,,,,,,Simulated
+10008,2026-12-27T08:14:25,4624,Successful logon,WS-SALES-022.corp.local,-,-,apatel,0x6201,10.10.10.38,2,,,,,,,Simulated
+10009,2026-12-27T08:14:31,4625,Failed logon,WS-FIN-014.corp.local,-,-,jsmith,,10.10.20.55,10,0xC000006A,,,,,,,Simulated
+10010,2026-12-27T08:14:38,4625,Failed logon,WS-FIN-014.corp.local,-,-,jsmith,,10.10.20.55,10,0xC000006A,,,,,,,Simulated
+10011,2026-12-27T08:15:04,4624,Successful logon,WS-FIN-014.corp.local,-,-,jsmith,0x7A91F2,10.10.20.55,10,,,,,,,Simulated
+10012,2026-12-27T08:15:05,4672,Special privileges assigned,WS-FIN-014.corp.local,jsmith,0x7A91F2,,,,,,,,,,,,Simulated
+10013,2026-12-27T08:16:20,4624,Successful logon,WS-OPS-003.corp.local,-,-,tgarcia,0x81B0,10.10.10.41,2,,,,,,,Simulated
+10014,2026-12-27T08:17:02,4688,Process creation,WS-FIN-014.corp.local,jsmith,0x7A91F2,,,,,,,"","C:\Windows\System32\whoami.exe","whoami.exe /all","C:\Windows\System32\cmd.exe",Simulated
+10015,2026-12-27T08:18:44,4688,Process creation,WS-FIN-014.corp.local,jsmith,0x7A91F2,,,,,,,"","C:\Windows\System32\net.exe","net.exe user","C:\Windows\System32\cmd.exe",Simulated
+10016,2026-12-27T08:20:11,4720,User account created,WS-FIN-014.corp.local,jsmith,0x7A91F2,svc-helpdesk,,,,,,,,,,Simulated
+10017,2026-12-27T08:21:07,4624,Successful logon,WS-HR-008.corp.local,-,-,lchen,0x91D2,10.10.10.29,2,,,,,,,Simulated
+10018,2026-12-27T08:22:36,4732,Member added to local security group,WS-FIN-014.corp.local,jsmith,0x7A91F2,Administrators,, ,,,Administrators,svc-helpdesk,,,,Simulated
+10019,2026-12-27T08:23:10,4624,Successful logon,WS-FIN-014.corp.local,-,-,svc-helpdesk,0x8B10C4,10.10.20.55,10,,,,,,,Simulated
+10020,2026-12-27T08:23:11,4672,Special privileges assigned,WS-FIN-014.corp.local,svc-helpdesk,0x8B10C4,,,,,,,,,,,,Simulated
+10021,2026-12-27T08:24:02,4688,Process creation,WS-FIN-014.corp.local,svc-helpdesk,0x8B10C4,,,,,,,,"C:\Windows\System32\cmd.exe","cmd.exe /c net.exe localgroup Administrators svc-helpdesk /add","C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe",Simulated
+10022,2026-12-27T08:25:19,4688,Process creation,WS-FIN-014.corp.local,svc-helpdesk,0x8B10C4,,,,,,,,"C:\Windows\System32\wevtutil.exe","wevtutil.exe cl Security","C:\Windows\System32\cmd.exe",Simulated
+10023,2026-12-27T08:25:21,1102,Audit log cleared,WS-FIN-014.corp.local,svc-helpdesk,0x8B10C4,,,,,,,,,,,,Simulated
+10024,2026-12-27T08:27:04,4624,Successful logon,WS-SALES-022.corp.local,-,-,apatel,0x6202,10.10.10.38,2,,,,,,,Simulated
+10025,2026-12-27T08:28:16,4688,Process creation,WS-OPS-003.corp.local,tgarcia,0x81B0,,,,,,,,"C:\Windows\System32\mspaint.exe","mspaint.exe","C:\Windows\explorer.exe",Simulated
+10026,2026-12-27T08:30:00,4624,Successful logon,DC01.corp.local,-,-,svc_backup,0x44B2,10.10.10.12,3,,,,,,,Simulated
