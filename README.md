@@ -294,21 +294,59 @@ The investigation also demonstrated the importance of correlating multiple event
 
 ## Evidence and Screenshots
 
-The following screenshots document the investigation process:
+The following screenshots document the investigation process and key findings.
 
-| Screenshot | Evidence |
-|---|---|
-| `01-windows-security-index.png` | Creation of the dedicated Splunk index |
-| `02-windows-security-events-ingested.png` | Successful ingestion of 26 events |
-| `03-brute-force-detection.png` | Failed authentication analysis |
-| `04-failed-to-successful-authentication.png` | Correlation of failed and successful logins |
-| `05-successful-remote-logon.png` | Successful remote authentication |
-| `06-account-creation-event.png` | New account creation |
-| `07-administrator-group-addition.png` | Local Administrators group membership change |
-| `08-account-creation-and-escalation-timeline.png` | Account creation and privilege assignment correlation |
-| `09-suspicious-process-execution.png` | Suspicious process and command-line activity |
-| `10-security-audit-log-cleared.png` | Security audit log clearing |
-| `11-complete-incident-timeline.png` | Final incident timeline investigation |
+### 1. Lab Setup and Data Ingestion
+
+**Splunk index creation**
+
+![Splunk index creation](evidence/01-windows-security-index.PNG)
+
+**Windows Security event ingestion**
+
+![Windows Security events ingested](evidence/02-windows-security-events-ingested.PNG)
+
+### 2. Authentication Investigation
+
+**Failed authentication attempts**
+
+![Brute force detection](evidence/03-brute-force-detection.PNG)
+
+**Failed-to-successful authentication correlation**
+
+![Failed to successful authentication](evidence/04-failed-to-successful-authentication.PNG)
+
+**Successful remote logon**
+
+![Successful remote logon](evidence/05-successful-remote-logon.PNG)
+
+### 3. Account Creation and Privilege Escalation
+
+**Account creation event**
+
+![Account creation](evidence/06-account-creation-event.PNG)
+
+**Administrator group membership change**
+
+![Administrator group addition](evidence/07-administrator-group-addition.PNG)
+
+**Account creation and privilege escalation timeline**
+
+![Account creation and escalation timeline](evidence/08-account-creation-and-escalation-timeline.PNG)
+
+### 4. Process Execution and Evidence Destruction
+
+**Suspicious process execution**
+
+![Suspicious process execution](evidence/09-suspicious-process-execution.PNG)
+
+**Security audit log cleared**
+
+![Security audit log cleared](evidence/10-security-audit-log-cleared.PNG)
+
+### 5. Complete Incident Timeline
+
+![Complete incident timeline](evidence/11-complete-incident-timeline.PNG)
 
 ---
 
